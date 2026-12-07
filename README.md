@@ -323,7 +323,9 @@ ZOOM.XML
 
 ## OUTPUT
 ### activity_main.xml
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/7fae291c-6870-4742-ba18-53b5076fba16" /><br>
+
+<img width="1365" height="768" alt="image" src="https://github.com/user-attachments/assets/9430a196-58fd-4bee-9806-c92aa79479fe" />
+
 ### MainActivity.java
 <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/05fda8e7-83c1-4ced-845f-1d318e8f8da3" /><br>
 ### Blink

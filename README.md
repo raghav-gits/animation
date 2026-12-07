@@ -30,8 +30,8 @@ Step 7: Save and run the application
 ## PROGRAM:
 ```
 Program to display animation operation”.
-Developed by : SURYANARAYANAN T
-Registeration Number : 212224040341
+Developed by : GURURAGAV PONJEEVITH V
+Registeration Number : 212223220027
 ```
 ACTIVITY_MAIN.XML:
 

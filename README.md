@@ -327,7 +327,7 @@ ZOOM.XML
 <img width="1365" height="768" alt="image" src="https://github.com/user-attachments/assets/9430a196-58fd-4bee-9806-c92aa79479fe" />
 
 ### MainActivity.java
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/05fda8e7-83c1-4ced-845f-1d318e8f8da3" /><br>
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/0f2ffc81-b40a-4d12-afff-4dc4039c1b7f" />
 ### Blink
 <img width="396" height="805" alt="image" src="https://github.com/user-attachments/assets/7ca5befc-2f2c-4c2e-becb-4c056ba028a1" /><br>
 ### Slide
